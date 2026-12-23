@@ -49,7 +49,7 @@ This mod replaces several stock KSP engines with significantly upgraded "OP" (ov
 ## Installation
 
 ### Automatic Installation
-1. Download the latest release from the [Releases](https://github.com/S1xinch/KSP-OPEnginesMod/releases) page
+1. Download the latest release from the [Releases](https://github.com/Cmdr-duckworthy/KSP-OPEnginesMod/releases) page
 2. Extract the downloaded ZIP file
 3. Copy the `GameData` folder contents into your KSP `GameData` directory
 4. If prompted by Module Manager, select your preferred configuration
@@ -137,7 +137,7 @@ Located in `GameData/OPEnginesMod/Patches/`:
 - Reduce particle effects in game settings
 
 ### Getting Help
-1. Check the [Issues](https://github.com/S1xinch/KSP-OPEnginesMod/issues) page
+1. Check the [Issues](https://github.com/Cmdr-duckworthy/KSP-OPEnginesMod/issues) page
 2. Provide your KSP version and mod list
 3. Include relevant excerpts from `KSP.log`
 
@@ -153,7 +153,7 @@ This mod uses standard KSP part configuration files (`.cfg`). To create addition
 
 ### Building From Source
 ```bash
-git clone https://github.com/S1xinch/KSP-OPEnginesMod.git
+git clone https://github.com/Cmdr-duckworthy/KSP-OPEnginesMod.git
 cd KSP-OPEnginesMod
 # Copy GameData folder to your KSP installation
 cp -r GameData /path/to/KSP/GameData
@@ -175,7 +175,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## Credits
 
-- **Original Creator:** S1xinch
+- **Original Creator:** Cmdr-duckworthy
 - **Based on:** Kerbal Space Program by Squad
 - **Dependencies:** Module Manager community, Community Category Kit contributors
 
@@ -194,4 +194,4 @@ See [CHANGELOG.md](CHANGELOG.md) for version history and planned features.
 
 **Happy flying!** 🚀
 
-For updates and discussions, visit the [GitHub repository](https://github.com/S1xinch/KSP-OPEnginesMod).
+For updates and discussions, visit the [GitHub repository](https://github.com/Cmdr-duckworthy/KSP-OPEnginesMod).
